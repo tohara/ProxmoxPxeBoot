@@ -1,5 +1,10 @@
 # ProxmoxBootImage
 
+## Sample usage:
+
+sudo ./build-pve-initrd.sh /path/to/proxmox-ve_9.1-1.iso /path/to/outputfolder
+
+## Sample iPXE file
 ```ipxe
 #!ipxe
 set base http://${next-server}/wwwroot
